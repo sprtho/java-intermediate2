@@ -21,7 +21,7 @@ ctrl + N -> 전체 소스 검색
 
 ctrl + o -> method overiding
 
-ctrl + alt + n -> 변수 합치기
+ctrl + alt + n -> 겹치는 변수를 다 합치는 역할 (Inline variable)
 
 ctrl + alt + shift + t -> 프로그램 로직을 method로 변환
 ctrl + alt + shift + t -> inline Varialbe 누르면 변수 합침
